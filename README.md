@@ -2,7 +2,7 @@
 
 # Queu
 
-A queue number system for clinics and service counters. Visitors take a number on their phone, staff call it from the counter, and a TV display announces it. Every screen updates live.
+A queue number system for clinics and service counters. Visitors take a number, staff call it from the counter, and a TV display announces it. It runs entirely in the browser, with no server or account.
 
 <p align="center"><img src="promo.gif" width="640" alt="A visitor takes a number while staff call it"></p>
 
@@ -10,22 +10,23 @@ A queue number system for clinics and service counters. Visitors take a number o
 | --- | --- | --- |
 | ![Registration](assets/previews/preview-1.png) | ![Ticket](assets/previews/preview-2.png) | ![Counter](assets/previews/preview-3.png) |
 
-| TV display | Dashboard | Scan result |
+| TV display | Dashboard | Scanned ticket |
 | --- | --- | --- |
-| ![TV display](assets/previews/preview-4.png) | ![Admin dashboard](assets/previews/preview-5.png) | ![Status page opened by the QR code](assets/previews/preview-6.png) |
+| ![TV display](assets/previews/preview-4.png) | ![Admin dashboard](assets/previews/preview-5.png) | ![Page opened by the ticket QR code](assets/previews/preview-6.png) |
 
 ## Features
 
-- Guest or account sign-in, ticket with a QR code
-- Scanning the code opens a live status page with no name or phone number
+- Visitors take a number without signing in; staff screens are protected by a PIN
+- The ticket QR code opens a page showing only the number and service, never a name or phone number
+- Counter and TV screens stay in sync between tabs of the same browser
 - Counter screen: call next, recall, complete or skip, with voice announcement
 - TV display with the number being called and the waiting list; background music is turned down during voice calls
 - Admin dashboard, today's statistics, and management of services and counters
 
 ## Built with
 
-Flutter (web) and Firebase (Authentication, Firestore).
+Flutter (web). Data is stored on the device, in the browser's local storage, so separate devices do not share a queue.
 
-Screens show sample data from a local test environment. The source code is private.
+Screens show sample data from a local test run. The source code is private.
 
 [Watch the video](assets/promo.mp4)
