@@ -30,3 +30,9 @@ Flutter (web). Data is stored on the device, in the browser's local storage, so 
 Screens show sample data from a local test run. The source code is private.
 
 [Watch the video](assets/promo.mp4)
+
+## Source code
+
+The code lives in a private repository. Access can be provided on request for hiring or review purposes.
+
+<img src="assets/source/private-repo.png" width="720" alt="Private repository on GitHub">
