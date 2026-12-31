@@ -14,6 +14,8 @@ A queue number system for clinics and service counters. Visitors take a number, 
 | --- | --- | --- |
 | ![TV display](assets/previews/preview-4.png) | ![Admin dashboard](assets/previews/preview-5.png) | ![Page opened by the ticket QR code](assets/previews/preview-6.png) |
 
+**[Live demo](https://queuapp.vercel.app/)**
+
 ## Features
 
 - Visitors take a number without signing in; staff screens are protected by a PIN
@@ -30,6 +32,11 @@ Flutter (web). Data is stored on the device, in the browser's local storage, so 
 Screens show sample data from a local test run. The source code is private.
 
 [Watch the video](assets/promo.mp4)
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Source code
 
